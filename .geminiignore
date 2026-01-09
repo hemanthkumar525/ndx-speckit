@@ -1,0 +1,7 @@
+# General ignore patterns for Gemini
+.vscode/
+.idea/
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store

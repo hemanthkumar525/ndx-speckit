@@ -1,0 +1,17 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Virtual environment
+.venv/
+venv/
+
+# Distribution and build artifacts
+dist/
+build/
+*.egg-info/
+
+# Logs and environment variables
+*.log
+.env
+.env.*

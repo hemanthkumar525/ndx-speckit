@@ -1,0 +1,30 @@
+[project]
+name = "nasdaq_trading_engine"
+version = "0.1.0"
+description = "Nasdaq Mean-Reversion Trading Decision Engine"
+authors = [{ name = "Gemini", email = "gemini@example.com" }]
+dependencies = [
+    "pandas",
+    "numpy",
+    "ta",
+    "yfinance",
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"] # Error, Flake8, Warnings, Isort
+ignore = ["W292"] # Ignore no-newline-at-end-of-file for now
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+docstring-code-format = true
+line-ending = "auto"
